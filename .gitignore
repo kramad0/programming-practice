@@ -1,0 +1,7 @@
+# Ignore source materials
+**/resources/
+
+# Ignore VSCode workspace, Jupyter work files
+.venv/
+venv/
+.ipynb_checkpoints/
