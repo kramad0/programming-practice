@@ -1,6 +1,7 @@
 # Ignore source materials
 **/resources/
 **/datasets/
+**/databases/
 
 # Ignore VSCode workspace, Jupyter work files
 .venv/
